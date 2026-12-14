@@ -6,10 +6,6 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 
-/**
- * Create or replace a saved address. Update is full replacement, like every field here:
- * a PUT without {@code latitude}/{@code longitude} removes the map pin.
- */
 public record AddressRequest(
 
         @NotBlank(message = "Recipient name is required")
